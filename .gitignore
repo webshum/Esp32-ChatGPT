@@ -1,0 +1,57 @@
+
+# Build artifacts (ESP-IDF)
+build/
+sdkconfig
+sdkconfig.old
+flash_project_args
+
+# Build artifacts (PlatformIO)
+.cache
+.pio/
+.vscode/
+.history/
+
+# Common build output
+*.bin
+*.elf
+*.map
+*.hex
+*.uf2
+*.factory
+*.bootloader
+
+# Temporary files
+*.o
+*.d
+*.a
+*.lib
+*.so
+*.lo
+*.la
+*.ln
+*.pyc
+*.pyo
+*.swp
+*~
+.#*
+
+# IDE specific files
+.vscode/
+.idea/
+.project
+.cproject
+*.code-workspace
+*.creator
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+
+# Other common files
+tags
+cscope.*
+
+compile_commands.json
